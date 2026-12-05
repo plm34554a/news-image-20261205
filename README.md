@@ -1,7 +1,8 @@
 # The World Today — 5 December 2026
 
-[![make.fun](https://make.fun/badge/news-image-20261205)](https://make.fun/competitions/news-image-20261205)
-[![Prize $100](https://img.shields.io/badge/prize-%24100-green)](https://make.fun/competitions/news-image-20261205)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/plm34554a/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/plm34554a/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 A broadsheet-style newspaper front page that sums up 5 December 2026's world news in a single 1024×1024 image. The lead story is Bitcoin falling below $50,000 on encryption-security fears, with a hand-drawn price chart dipping through the $50,000 line — plus eight more stories from Beirut to Oslo and an "In Brief" strip covering the rest of the day.
 
